@@ -1,0 +1,21 @@
+{
+  "memory": "",
+  "turns": [
+    {
+      "role": "system",
+      "content": "Respond with hello world and your name"
+    },
+    {
+      "role": "assistant",
+      "content": "Привет, мир! Я Оскар, твой дружелюбный помощник в мире Minecraft."
+    },
+    {
+      "role": "user",
+      "content": "MarkZag: собери 10 дубовых брёвен"
+    }
+  ],
+  "self_prompting_state": 0,
+  "self_prompt": null,
+  "taskStart": 1788178438819,
+  "last_sender": null
+}

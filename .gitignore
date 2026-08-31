@@ -1,0 +1,13 @@
+node_modules/
+logs/
+bots/*.log
+voice/models/
+keys.json
+.env
+.DS_Store
+*.log
+*.tmp
+*.pid
+mc-server/world/
+mc-server/*.lock
+FreeDeepseekAPI/

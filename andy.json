@@ -1,0 +1,26 @@
+{
+    "name": "oscar",
+
+    "model": "zenproxy/GigaChat-Pro",
+
+    "self_prompt_model": "ollama/andy-3.5-small",
+
+    "code_model": "ollama/qwen2.5:7b-instruct-q4_K_M",
+
+    "embedding": "ollama/nomic-embed-text",
+
+    "self_prompt_params": {
+        "options": {
+            "num_predict": 512
+        }
+    },
+
+    "params": {
+        "max_completion_tokens": 4096
+    },
+
+    "speak_model": "silero/aidar",
+
+    "auto_goal_on": false
+
+}

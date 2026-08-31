@@ -1,0 +1,8 @@
+{
+  "botName": "Оскар",
+  "playerName": "MarkZag",
+  "nickname": "Mark",
+  "cloudOff": false,
+  "localOff": true,
+  "chatModel": "zenproxy/GigaChat-Pro"
+}
